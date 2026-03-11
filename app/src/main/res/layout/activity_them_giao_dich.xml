@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FA"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="24dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thêm giao dịch mới"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginStart="16dp"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nhập nhanh bằng AI"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtGhiChuAI"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@android:drawable/edit_text"
+        android:gravity="top|start"
+        android:hint="VD: Trưa nay đi ăn nướng hàu với bạn bè hết 250k..."
+        android:padding="12dp"
+        android:inputType="textMultiLine"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnPhanTichAI"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="✨ Phân tích tự động"
+        android:backgroundTint="#2196F3"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:cornerRadius="12dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kết quả trích xuất:"
+                android:textStyle="bold"
+                android:textColor="#888888"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/edtSoTien"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Số tiền (VNĐ)"
+                android:inputType="numberDecimal"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FF4B4B"/>
+
+            <EditText
+                android:id="@+id/edtDanhMuc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Danh mục (VD: Ăn uống, Di chuyển)"
+                android:layout_marginTop="8dp"/>
+
+            <EditText
+                android:id="@+id/edtGhiChuChiTiet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ghi chú chi tiết"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <Button
+        android:id="@+id/btnLuuGiaoDich"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="LƯU GIAO DỊCH"
+        android:backgroundTint="#FF4B4B"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:cornerRadius="16dp"/>
+
+</LinearLayout>
